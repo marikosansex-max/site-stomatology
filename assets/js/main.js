@@ -215,6 +215,7 @@
       const cap = f.querySelector('.scan-cap h3');
       const fb = f.querySelector('.scan-fallback');
       return {
+        img: img,
         src: img ? img.getAttribute('src') : '',
         alt: img ? img.getAttribute('alt') : '',
         cap: cap ? cap.textContent : '',
@@ -228,7 +229,7 @@
     function render() {
       const s = scans[idx];
       lb.classList.toggle('missing', s.missing);
-      lbImg.src = s.src;
+      lbImg.src = (s.img && s.img.currentSrc) || s.src;
       lbImg.alt = s.alt;
       if (lbFallback) lbFallback.innerHTML = s.fallback;
       if (lbCap) lbCap.textContent = s.cap;

@@ -5,7 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Практическая Стоматология — стоматология в Москве | Удальцова, 15</title>
 <meta name="description" content="Клиника «Практическая Стоматология» на Удальцова, 15: врачи с опытом от 10 до 35 лет. Консультация стоимостью 5 000 ₽ — бесплатно при заполнении анкеты. Рейтинг 4,9 на Яндекс Картах.">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preload" as="image" href="assets/hero-desktop.webp" type="image/webp" media="(min-width:641px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-mobile.webp" type="image/webp" media="(max-width:640px)" fetchpriority="high">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="stylesheet" href="assets/css/style.css?v=13">
 </head>
 <body class="page-index">
 
@@ -58,8 +62,10 @@
 
 <section class="hero" id="hero">
   <picture class="hero-media">
+    <source type="image/webp" media="(max-width:640px)" srcset="assets/hero-mobile.webp">
+    <source type="image/webp" srcset="assets/hero-desktop.webp">
     <source media="(max-width:640px)" srcset="assets/hero-mobile.png">
-    <img src="assets/hero-desktop.png" alt="" aria-hidden="true" onerror="this.closest('.hero-media').style.display='none'">
+    <img src="assets/hero-desktop.png" alt="" aria-hidden="true" width="1672" height="941" decoding="async" fetchpriority="high" onerror="this.closest('.hero-media').style.display='none'">
   </picture>
   <div class="hero-scrim"></div>
   <div class="container">
@@ -127,11 +133,11 @@
     <h2 class="section-title">Наши врачи</h2>
     <p class="section-sub">Вас лечат одни и те же специалисты: кандидаты медицинских наук и врачи с опытом от 10 до 35 лет. Без ротации и передачи пациента «по кругу».</p>
     <div class="doctors-grid">
-      <div class="doctor-card"><div class="doctor-avatar"><img src="assets/img/doctors/avatar-ochirov.jpg" alt="Очиров Е. А." width="92" height="92" loading="lazy"></div><span class="doctor-exp">Стаж 31 год</span><h3>Очиров Евгений Александрович</h3><p class="doctor-role">Главный врач · стоматолог-имплантолог · стоматолог-хирург</p><p class="doctor-degree">Кандидат медицинских наук</p></div>
-      <div class="doctor-card"><div class="doctor-avatar"><img src="assets/img/doctors/avatar-belousova.jpg" alt="Белоусова М. А." width="92" height="92" loading="lazy"></div><span class="doctor-exp">Стаж 30 лет</span><h3>Белоусова Маргарита Александровна</h3><p class="doctor-role">Ортодонт · стоматолог-ортопед</p><p class="doctor-degree">Кандидат медицинских наук</p></div>
-      <div class="doctor-card"><div class="doctor-avatar"><img src="assets/img/doctors/avatar-khasanov.jpg" alt="Хасанов И. Ф." width="92" height="92" loading="lazy"></div><span class="doctor-exp">Стаж 35 лет</span><h3>Хасанов Игорь Фаридович</h3><p class="doctor-role">Стоматолог-ортопед</p><p class="doctor-degree">&nbsp;</p></div>
-      <div class="doctor-card"><div class="doctor-avatar"><img src="assets/img/doctors/avatar-batueva.jpg" alt="Батуева Е. Н." width="92" height="92" loading="lazy"></div><span class="doctor-exp">Стаж 20 лет</span><h3>Батуева Екатерина Николаевна</h3><p class="doctor-role">Стоматолог-хирург · имплантолог</p><p class="doctor-degree">&nbsp;</p></div>
-      <div class="doctor-card"><div class="doctor-avatar"><img src="assets/img/doctors/avatar-kosareva.jpg" alt="Косарева Н. И." width="92" height="92" loading="lazy"></div><span class="doctor-exp">Стаж 10 лет</span><h3>Косарева Нина Игоревна</h3><p class="doctor-role">Стоматолог-терапевт</p><p class="doctor-degree">&nbsp;</p></div>
+      <div class="doctor-card"><div class="doctor-avatar"><picture><source type="image/webp" srcset="assets/img/doctors/avatar-ochirov.webp"><img src="assets/img/doctors/avatar-ochirov.jpg" alt="Очиров Е. А." width="92" height="92" loading="lazy" decoding="async"></picture></div><span class="doctor-exp">Стаж 31 год</span><h3>Очиров Евгений Александрович</h3><p class="doctor-role">Главный врач · стоматолог-имплантолог · стоматолог-хирург</p><p class="doctor-degree">Кандидат медицинских наук</p></div>
+      <div class="doctor-card"><div class="doctor-avatar"><picture><source type="image/webp" srcset="assets/img/doctors/avatar-belousova.webp"><img src="assets/img/doctors/avatar-belousova.jpg" alt="Белоусова М. А." width="92" height="92" loading="lazy" decoding="async"></picture></div><span class="doctor-exp">Стаж 30 лет</span><h3>Белоусова Маргарита Александровна</h3><p class="doctor-role">Ортодонт · стоматолог-ортопед</p><p class="doctor-degree">Кандидат медицинских наук</p></div>
+      <div class="doctor-card"><div class="doctor-avatar"><picture><source type="image/webp" srcset="assets/img/doctors/avatar-khasanov.webp"><img src="assets/img/doctors/avatar-khasanov.jpg" alt="Хасанов И. Ф." width="92" height="92" loading="lazy" decoding="async"></picture></div><span class="doctor-exp">Стаж 35 лет</span><h3>Хасанов Игорь Фаридович</h3><p class="doctor-role">Стоматолог-ортопед</p><p class="doctor-degree">&nbsp;</p></div>
+      <div class="doctor-card"><div class="doctor-avatar"><picture><source type="image/webp" srcset="assets/img/doctors/avatar-batueva.webp"><img src="assets/img/doctors/avatar-batueva.jpg" alt="Батуева Е. Н." width="92" height="92" loading="lazy" decoding="async"></picture></div><span class="doctor-exp">Стаж 20 лет</span><h3>Батуева Екатерина Николаевна</h3><p class="doctor-role">Стоматолог-хирург · имплантолог</p><p class="doctor-degree">&nbsp;</p></div>
+      <div class="doctor-card"><div class="doctor-avatar"><picture><source type="image/webp" srcset="assets/img/doctors/avatar-kosareva.webp"><img src="assets/img/doctors/avatar-kosareva.jpg" alt="Косарева Н. И." width="92" height="92" loading="lazy" decoding="async"></picture></div><span class="doctor-exp">Стаж 10 лет</span><h3>Косарева Нина Игоревна</h3><p class="doctor-role">Стоматолог-терапевт</p><p class="doctor-degree">&nbsp;</p></div>
     </div>
     <!-- Исправленный текст под врачами -->
     <p class="prices-note" style="margin-top:26px">Вся команда, сведения об образовании и сертификатах специалистов — на странице <a href="team.html">«Наша команда»</a>. Имеются противопоказания, необходима консультация специалиста.</p>
@@ -275,6 +281,6 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v=13" defer></script>
 </body>
 </html>
